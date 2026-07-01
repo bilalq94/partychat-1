@@ -2,23 +2,23 @@
 // that stays readable and calm — the vibe is "friendly gathering", not "club".
 
 export const colors = {
-  bg: '#12082e',
-  bgElevated: '#1c1146',
-  surface: '#241659',
-  surfaceMuted: '#2e1e6b',
-  border: '#3a2a7a',
+  bg: '#0b1220',
+  bgElevated: '#111c30',
+  surface: '#16243d',
+  surfaceMuted: '#1e2f4d',
+  border: '#2b3d5f',
 
-  primary: '#ff5c9e', // party pink
-  primaryDark: '#d13d7d',
-  accent: '#7c5cff', // electric violet
-  accentSoft: '#a48bff',
-  mint: '#3ad6b0', // "safe / positive" signals
-  amber: '#ffcc4d',
-  danger: '#ff6b6b',
+  primary: '#2f7bff', // electric blue
+  primaryDark: '#1f5fd0',
+  accent: '#12b8c9', // cyan
+  accentSoft: '#5fe1ec',
+  mint: '#2fe08a', // "safe / positive" signals
+  amber: '#ffc043',
+  danger: '#ff5c6c',
 
-  text: '#f5f2ff',
-  textMuted: '#b7abe0',
-  textFaint: '#8579b8',
+  text: '#eef4ff',
+  textMuted: '#9fb2d0',
+  textFaint: '#6c81a6',
 
   onPrimary: '#ffffff',
 };
