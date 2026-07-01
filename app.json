@@ -35,6 +35,9 @@
           "locationWhenInUsePermission": "PartyChat uses your location to show interest-based groups happening near you."
         }
       ]
-    ]
+    ],
+    "experiments": {
+      "baseUrl": "/partychat-1"
+    }
   }
 }
