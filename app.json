@@ -1,23 +1,40 @@
 {
   "expo": {
-    "name": "partychat",
-    "description": "An empty new project",
+    "name": "PartyChat",
     "slug": "partychat",
-    "privacy": "public",
-    "sdkVersion": "18.0.0",
     "version": "1.0.0",
     "orientation": "portrait",
-    "primaryColor": "#cccccc",
+    "scheme": "partychat",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
     "icon": "./assets/icons/app.png",
-    "loading": {
-      "icon": "./assets/icons/loading.png",
-      "hideExponentText": false
-    },
-    "packagerOpts": {
-      "assetExts": ["ttf", "mp4", "otf"]
+    "splash": {
+      "backgroundColor": "#12082e",
+      "resizeMode": "contain",
+      "image": "./assets/icons/loading.png"
     },
     "ios": {
-      "supportsTablet": true
-    }
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "PartyChat uses your location to show interest-based groups happening near you."
+      }
+    },
+    "android": {
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/icons/app.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "PartyChat uses your location to show interest-based groups happening near you."
+        }
+      ]
+    ]
   }
 }
